@@ -1,0 +1,5 @@
+{
+  "name": "Banana Placement",
+  "description": "An AI-powered image editing tool. Upload an image, draw a mask to select an area, provide a prompt, and generate a new version of your image with AI modifications.",
+  "requestFramePermissions": []
+}
